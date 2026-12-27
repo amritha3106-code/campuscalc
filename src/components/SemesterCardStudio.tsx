@@ -444,7 +444,7 @@ export function SemesterCardStudio() {
       att: attendance,
       ...(showName && studentName ? { name: studentName } : {}),
     });
-    const url = `${window.location.origin}/semester-card?${params.toString()}`;
+    const url = `${window.location.origin}${window.location.pathname}?${params.toString()}`;
     navigator.clipboard?.writeText(url);
     setCopiedLink(true);
     setTimeout(() => setCopiedLink(false), 1800);

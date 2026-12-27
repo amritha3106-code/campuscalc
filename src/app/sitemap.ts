@@ -1,6 +1,8 @@
 import type { MetadataRoute } from "next";
 import { UNIVERSITIES } from "@/lib/universities";
 
+export const dynamic = "force-static";
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://campuscalc.in";
   const now = new Date();
